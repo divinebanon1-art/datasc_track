@@ -1,0 +1,4 @@
+species,effectif,frequence,pourcentage,cumul_effectif,cumul_pourcentage
+setosa,50,0.3333333333333333,33.33,50,33.33
+versicolor,50,0.3333333333333333,33.33,100,66.66
+virginica,50,0.3333333333333333,33.33,150,99.99
